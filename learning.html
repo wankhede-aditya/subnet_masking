@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Networking Learning Hub | NetCalc</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="logo">
+                <span class="logo-icon">🌐</span>
+                <h2>NetCalc</h2>
+            </div>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="index.html#calculator">Calculator</a>
+                <a href="learning.html">Learning</a>
+                <a href="index.html#about">About</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="learning-hero">
+
+        <div class="container">
+
+            <span class="hero-tag">NETWORKING KNOWLEDGE HUB</span>
+
+            <h1>Learn Computer Networking</h1>
+
+            <p>
+                Explore networking concepts, understand IP addressing,
+                learn subnetting and strengthen your networking fundamentals
+                with detailed explanations and visual diagrams.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOPIC NAVIGATION -->
+    <section class="container learning-container">
+
+        <div class="learning-heading">
+            <h2>Networking Topics</h2>
+
+            <p>
+                Select a topic and explore its concepts in detail.
+            </p>
+        </div>
+
+
+        <div class="topic-grid">
+
+            <a href="#networking-basics" class="topic-card">
+                <span>01</span>
+                <h3>Networking Basics</h3>
+                <p>Introduction to computer networks.</p>
+            </a>
+
+            <a href="#ip-addressing" class="topic-card">
+                <span>02</span>
+                <h3>IP Addressing</h3>
+                <p>Understand IPv4 and its structure.</p>
+            </a>
+
+            <a href="#ip-classes" class="topic-card">
+                <span>03</span>
+                <h3>IP Address Classes</h3>
+                <p>Learn about Class A, B, C, D and E.</p>
+            </a>
+
+            <a href="#subnet-mask" class="topic-card">
+                <span>04</span>
+                <h3>Subnet Mask</h3>
+                <p>Understand network and host portions.</p>
+            </a>
+
+            <a href="#cidr" class="topic-card">
+                <span>05</span>
+                <h3>CIDR Notation</h3>
+                <p>Learn prefix notation and its usage.</p>
+            </a>
+
+            <a href="#subnetting" class="topic-card">
+                <span>06</span>
+                <h3>Subnetting</h3>
+                <p>Understand subnet division and calculations.</p>
+            </a>
+
+        </div>
+
+
+        <!-- THEORY SECTION 1 -->
+        <article class="theory-section" id="networking-basics">
+
+            <span class="theory-number">TOPIC 01</span>
+
+            <h2>Introduction to Computer Networking</h2>
+
+            <p>
+                Computer networking refers to the process of connecting
+                two or more computing devices to share information,
+                resources and services.
+            </p>
+
+            <img
+                src="assets/images/computer_basics.jpg"
+                alt="Computer networking diagram"
+                class="theory-image"
+            >
+
+            <h3>Why Do We Need Computer Networks?</h3>
+
+            <p>
+                Computer networks allow devices to communicate with
+                each other. They make it possible to share files,
+                access the internet, communicate through email
+                and use shared resources.
+            </p>
+
+            <h3>Types of Computer Networks</h3>
+
+            <ul>
+                <li><strong>LAN:</strong> Local Area Network.</li>
+                <li><strong>MAN:</strong> Metropolitan Area Network.</li>
+                <li><strong>WAN:</strong> Wide Area Network.</li>
+                <li><strong>PAN:</strong> Personal Area Network.</li>
+            </ul>
+
+            <div class="theory-note">
+                <strong>Important:</strong>
+                The Internet is the largest example of a WAN,
+                connecting networks across the world.
+            </div>
+
+        </article>
+
+
+        <!-- THEORY SECTION 2 -->
+        <article class="theory-section" id="ip-addressing">
+
+            <span class="theory-number">TOPIC 02</span>
+
+            <h2>IP Addressing</h2>
+
+            <p>
+                An IP address (Internet Protocol address) is a logical
+                numerical address assigned to a device on an IP network.
+                It helps identify devices and enables communication
+                between them.
+            </p>
+
+            <img
+                src="assets/images/ipv4.jpg"
+                alt="IPv4 address structure"
+                class="theory-image"
+            >
+
+            <h3>IPv4 Address Structure</h3>
+
+            <p>
+                IPv4 addresses consist of 32 bits divided into four
+                groups called octets. Each octet contains 8 bits
+                and is represented as a decimal number from 0 to 255.
+            </p>
+
+            <div class="example-box">
+
+                <h4>Example IPv4 Address</h4>
+
+                <h2>192.168.1.10</h2>
+
+                <p>
+                    Octet 1: 192 |
+                    Octet 2: 168 |
+                    Octet 3: 1 |
+                    Octet 4: 10
+                </p>
+
+                <p>Total: 32 bits</p>
+
+            </div>
+
+            <h3>Versions of IP Addresses</h3>
+
+            <ul>
+                <li><strong>IPv4:</strong> Uses 32-bit addresses.</li>
+                <li><strong>IPv6:</strong> Uses 128-bit addresses.</li>
+            </ul>
+
+        </article>
+
+
+        <!-- THEORY SECTION 3 -->
+        <article class="theory-section" id="ip-classes">
+
+            <span class="theory-number">TOPIC 03</span>
+
+            <h2>IP Address Classes</h2>
+
+            <p>
+                Traditionally, IPv4 addresses were divided into
+                five classes: A, B, C, D and E.
+            </p>
+
+            <img
+                src="assets/images/ipv4-classes.jpg"
+                alt="IP address classes diagram"
+                class="theory-image"
+            >
+
+            <div class="theory-table-wrapper">
+
+                <table class="theory-table">
+
+                    <thead>
+                        <tr>
+                            <th>Class</th>
+                            <th>First Octet Range</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>A</td>
+                            <td>1 - 126</td>
+                            <td>Large networks</td>
+                        </tr>
+
+                        <tr>
+                            <td>B</td>
+                            <td>128 - 191</td>
+                            <td>Medium networks</td>
+                        </tr>
+
+                        <tr>
+                            <td>C</td>
+                            <td>192 - 223</td>
+                            <td>Smaller networks</td>
+                        </tr>
+
+                        <tr>
+                            <td>D</td>
+                            <td>224 - 239</td>
+                            <td>Multicasting</td>
+                        </tr>
+
+                        <tr>
+                            <td>E</td>
+                            <td>240 - 255</td>
+                            <td>Reserved/experimental</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="theory-note">
+                <strong>Remember:</strong>
+                Classful addressing is a historical system.
+                Modern IP networks primarily use CIDR.
+                The range 127.0.0.0/8 is reserved for loopback.
+            </div>
+
+        </article>
+
+
+        <!-- THEORY SECTION 4 -->
+        <article class="theory-section" id="subnet-mask">
+
+            <span class="theory-number">TOPIC 04</span>
+
+            <h2>Subnet Mask</h2>
+
+            <p>
+                A subnet mask is a 32-bit number used with an IPv4
+                address to identify which bits represent the network
+                portion and which bits represent the host portion.
+            </p>
+
+            <img
+                src="assets/images/subnet-mask.jpg"
+                alt="Subnet mask explanation diagram"
+                class="theory-image"
+            >
+
+            <h3>Example</h3>
+
+            <div class="example-box">
+
+                <p>IP Address: 192.168.1.10</p>
+
+                <p>Subnet Mask: 255.255.255.0</p>
+
+                <p>Network Address: 192.168.1.0</p>
+
+            </div>
+
+            <h3>Common Subnet Masks</h3>
+
+            <ul>
+                <li>/8 = 255.0.0.0</li>
+                <li>/16 = 255.255.0.0</li>
+                <li>/24 = 255.255.255.0</li>
+                <li>/25 = 255.255.255.128</li>
+                <li>/26 = 255.255.255.192</li>
+            </ul>
+
+        </article>
+
+
+        <!-- THEORY SECTION 5 -->
+        <article class="theory-section" id="cidr">
+
+            <span class="theory-number">TOPIC 05</span>
+
+            <h2>CIDR Notation</h2>
+
+            <p>
+                CIDR stands for Classless Inter-Domain Routing.
+                It is a method of representing IP network prefixes
+                using a slash followed by a number.
+            </p>
+
+            <img
+                src="assets/images/cidr-notation.jpg"
+                alt="CIDR notation explanation"
+                class="theory-image"
+            >
+
+            <h3>Example</h3>
+
+            <div class="example-box">
+
+                <h2>192.168.1.0/24</h2>
+
+                <p>
+                    The number 24 indicates that the first
+                    24 bits represent the network prefix.
+                </p>
+
+            </div>
+
+            <p>
+                CIDR allows networks to use flexible prefix lengths
+                instead of depending on traditional IP address classes.
+            </p>
+
+        </article>
+
+
+        <!-- THEORY SECTION 6 -->
+        <article class="theory-section" id="subnetting">
+
+            <span class="theory-number">TOPIC 06</span>
+
+            <h2>Subnetting</h2>
+
+            <p>
+                Subnetting is the process of dividing a larger
+                IP network into smaller logical networks called
+                subnets.
+            </p>
+
+            <img
+                src="assets/images/subnetting-diagram.jpg"
+                alt="Subnetting network division diagram"
+                class="theory-image"
+            >
+
+            <h3>Advantages of Subnetting</h3>
+
+            <ul>
+                <li>Better network organization.</li>
+                <li>Efficient IP address allocation.</li>
+                <li>Improved network management.</li>
+                <li>Smaller broadcast domains.</li>
+            </ul>
+
+            <div class="theory-note">
+                <strong>Practical Learning:</strong>
+                Visit our IP Subnet Calculator to calculate
+                network addresses, broadcast addresses and
+                usable host ranges.
+            </div>
+
+            <a href="index.html#calculator" class="learning-button">
+                Open Subnet Calculator
+            </a>
+
+        </article>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 NetCalc | Networking Learning Hub</p>
+
+        <p>Built using HTML, CSS and JavaScript</p>
+
+    </footer>
+
+</body>
+
+</html>
